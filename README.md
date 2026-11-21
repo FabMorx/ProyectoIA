@@ -13,6 +13,7 @@ ProyectoIA/
 ├── requirements.txt             # Dependencias exportadas para instalación con pip
 ├── uv.lock                      # Lockfile reproducible de dependencias
 ├── README.md                    # Documentación completa del proyecto
+├── videoDrive.txt               # Link del Video
 ├── Documento_Tecnico_ETER.pdf   # Documento técnico de arquitectura, pruebas y ética
 └── src/
     ├── proyectointegradoria/    # Paquete base para build de uv
